@@ -1,0 +1,14 @@
+Package: NROptimization
+Type: Package
+Title: Newton Raphson Optimization
+Version: 0.1.0
+Authors@R: c(
+    person("Your Name", email = "email@youremail.com", role = c("aut","cre")),
+    person("Colleague Name", role = "aut")
+    )
+Maintainer: Your Name <email@youremail.com>
+Description: This function finds the root of a function using the Newton-Raphson method.
+License: Department of Statistics, Universitas Islam Indonesia
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.0.0
